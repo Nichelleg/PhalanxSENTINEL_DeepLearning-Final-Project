@@ -1,0 +1,108 @@
+{
+  "component": "Agent alert explainer (NLP)",
+  "owner": "Njeh Ababio",
+  "source": "reports/phase03/consolidated_alerts.json",
+  "count": 10,
+  "explained_alerts": [
+    {
+      "detector": "agent1_neural_net",
+      "scenario_id": 6,
+      "technique_id": "T0866",
+      "alert_score": 0.9717,
+      "is_true_positive": true,
+      "severity": "High",
+      "operator_brief": "The network anomaly detector (Agent 1) flagged scenario 6 with confidence 0.97. The pattern matches T0866 Exploitation of Remote Services: a remote service was exploited to gain a foothold. Recommended response: invoke NIST CSF ID.RA-01 (Vulnerabilities are identified); IEC 62443 SR 2.4 (Mobile code); D3FEND D3-NTA (Network Traffic Analysis), then confirm against the raw telemetry.",
+      "generation_method": "grounded"
+    },
+    {
+      "detector": "agent1_neural_net",
+      "scenario_id": 6,
+      "technique_id": "T0866",
+      "alert_score": 0.9933,
+      "is_true_positive": true,
+      "severity": "High",
+      "operator_brief": "The network anomaly detector (Agent 1) flagged scenario 6 with confidence 0.99. The pattern matches T0866 Exploitation of Remote Services: a remote service was exploited to gain a foothold. Recommended response: invoke NIST CSF ID.RA-01 (Vulnerabilities are identified); IEC 62443 SR 2.4 (Mobile code); D3FEND D3-NTA (Network Traffic Analysis), then confirm against the raw telemetry.",
+      "generation_method": "grounded"
+    },
+    {
+      "detector": "agent1_neural_net",
+      "scenario_id": 6,
+      "technique_id": "T0866",
+      "alert_score": 0.9907,
+      "is_true_positive": true,
+      "severity": "High",
+      "operator_brief": "The network anomaly detector (Agent 1) flagged scenario 6 with confidence 0.99. The pattern matches T0866 Exploitation of Remote Services: a remote service was exploited to gain a foothold. Recommended response: invoke NIST CSF ID.RA-01 (Vulnerabilities are identified); IEC 62443 SR 2.4 (Mobile code); D3FEND D3-NTA (Network Traffic Analysis), then confirm against the raw telemetry.",
+      "generation_method": "grounded"
+    },
+    {
+      "detector": "agent1_neural_net",
+      "scenario_id": 1,
+      "technique_id": "T0814",
+      "alert_score": 0.5028,
+      "is_true_positive": false,
+      "severity": "Low",
+      "operator_brief": "The network anomaly detector (Agent 1) flagged scenario 1 with confidence 0.50. The pattern matches T0814 Denial of Service: a denial-of-service flood overwhelmed the network or a device. Recommended response: invoke NIST CSF DE.CM-01 (Networks monitored); IEC 62443 SR 7.1 (Denial of service protection); D3FEND D3-NTA (Network Traffic Analysis), then confirm against the raw telemetry.",
+      "generation_method": "grounded"
+    },
+    {
+      "detector": "agent3_neural_net",
+      "scenario_id": 7,
+      "technique_id": "T0836",
+      "alert_score": 0.8443,
+      "is_true_positive": true,
+      "severity": "Medium",
+      "operator_brief": "The robot integrity monitor (Agent 3) flagged scenario 7 with confidence 0.84. The pattern matches T0836 Modify Parameter: an attacker changed a control parameter or setpoint on a PLC. Recommended response: invoke NIST CSF DE.CM-01 (Networks and network services are monitored); IEC 62443 SR 3.4 (Software and information integrity); D3FEND D3-NTA (Network Traffic Analysis), then confirm against the raw telemetry.",
+      "generation_method": "grounded"
+    },
+    {
+      "detector": "agent3_neural_net",
+      "scenario_id": 7,
+      "technique_id": "T0836",
+      "alert_score": 0.8724,
+      "is_true_positive": true,
+      "severity": "Medium",
+      "operator_brief": "The robot integrity monitor (Agent 3) flagged scenario 7 with confidence 0.87. The pattern matches T0836 Modify Parameter: an attacker changed a control parameter or setpoint on a PLC. Recommended response: invoke NIST CSF DE.CM-01 (Networks and network services are monitored); IEC 62443 SR 3.4 (Software and information integrity); D3FEND D3-NTA (Network Traffic Analysis), then confirm against the raw telemetry.",
+      "generation_method": "grounded"
+    },
+    {
+      "detector": "agent3_neural_net",
+      "scenario_id": 5,
+      "technique_id": "T0836",
+      "alert_score": 0.8764,
+      "is_true_positive": true,
+      "severity": "Medium",
+      "operator_brief": "The robot integrity monitor (Agent 3) flagged scenario 5 with confidence 0.88. The pattern matches T0836 Modify Parameter: an attacker changed a control parameter or setpoint on a PLC. Recommended response: invoke NIST CSF DE.CM-01 (Networks and network services are monitored); IEC 62443 SR 3.4 (Software and information integrity); D3FEND D3-NTA (Network Traffic Analysis), then confirm against the raw telemetry.",
+      "generation_method": "grounded"
+    },
+    {
+      "detector": "agent3_neural_net",
+      "scenario_id": 7,
+      "technique_id": "T0836",
+      "alert_score": 0.5519,
+      "is_true_positive": true,
+      "severity": "Low",
+      "operator_brief": "The robot integrity monitor (Agent 3) flagged scenario 7 with confidence 0.55. The pattern matches T0836 Modify Parameter: an attacker changed a control parameter or setpoint on a PLC. Recommended response: invoke NIST CSF DE.CM-01 (Networks and network services are monitored); IEC 62443 SR 3.4 (Software and information integrity); D3FEND D3-NTA (Network Traffic Analysis), then confirm against the raw telemetry.",
+      "generation_method": "grounded"
+    },
+    {
+      "detector": "agent3_neural_net",
+      "scenario_id": 5,
+      "technique_id": "T0836",
+      "alert_score": 1.0,
+      "is_true_positive": true,
+      "severity": "High",
+      "operator_brief": "The robot integrity monitor (Agent 3) flagged scenario 5 with confidence 1.00. The pattern matches T0836 Modify Parameter: an attacker changed a control parameter or setpoint on a PLC. Recommended response: invoke NIST CSF DE.CM-01 (Networks and network services are monitored); IEC 62443 SR 3.4 (Software and information integrity); D3FEND D3-NTA (Network Traffic Analysis), then confirm against the raw telemetry.",
+      "generation_method": "grounded"
+    },
+    {
+      "detector": "agent3_neural_net",
+      "scenario_id": 5,
+      "technique_id": "T0836",
+      "alert_score": 0.893,
+      "is_true_positive": true,
+      "severity": "Medium",
+      "operator_brief": "The robot integrity monitor (Agent 3) flagged scenario 5 with confidence 0.89. The pattern matches T0836 Modify Parameter: an attacker changed a control parameter or setpoint on a PLC. Recommended response: invoke NIST CSF DE.CM-01 (Networks and network services are monitored); IEC 62443 SR 3.4 (Software and information integrity); D3FEND D3-NTA (Network Traffic Analysis), then confirm against the raw telemetry.",
+      "generation_method": "grounded"
+    }
+  ]
+}
