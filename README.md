@@ -1,7 +1,7 @@
 # 🛡️ PhalanxSENTINEL
 ### AI-Powered Cybersecurity for Robotic Warehouse Operations
 
-#### **Developed by Phalanx AI:** Robert Thompson, Njeh Ababio, Olis Bahari, Nichelle Graf
+#### **Developed by Phalanx AI:** Robert Thompson, Njeh Ababio, Nichelle Graf
 
 #### Final Project  |  ITAI 2376 - Deep Learning  |  Fall 2026
 
@@ -21,28 +21,88 @@ PhalanxSENTINEL explores how specialized AI detection agents can work together t
 
 The project combines machine learning, synthetic cybersecurity data, threat simulation, and performance evaluation to investigate the capabilities and limitations of AI-assisted warehouse security.
 
-## Proposed System Architecture
+## Integrated Project Implementation
 
-PhalanxSENTINEL incorporates three specialized cybersecurity detection functions.
+**Integration completed: December 9, 2026**
 
-### Agent 1 — Network Anomaly Detection
-Monitors network traffic patterns to identify potentially malicious activity, including denial-of-service (DoS) attacks.
+PhalanxSENTINEL is an AI-driven cybersecurity prototype designed to explore intelligent threat detection, vulnerability assessment, and robotic integrity monitoring within a simulated operational technology (OT) environment.
 
-**Detection technology:** XGBoost machine learning classifier.
+The repository brings together two complementary areas of development:
 
-### Agent 2 — Vulnerability Assessment
-Evaluates and prioritizes potential cybersecurity vulnerabilities to support risk assessment and security decision-making.
+- **Dynamic Attack Simulation and Evaluation:** Simulation notebooks developed to explore cybersecurity scenarios, environmental behavior, and system evaluation.
+- **Deep Learning and Agent Architecture:** Machine learning and deep learning implementations, threat intelligence processing, agent orchestration, and operator alert explanations contained within the `phalanx_core/` directory.
+
+### Agent Architecture
+
+| Component | Function | Implementation |
+|---|---|---|
+| Agent 1 — Anomaly Detection | Identifies abnormal network behavior | Keras neural network |
+| Agent 2 — Vulnerability Assessment | Evaluates and prioritizes vulnerabilities | Logistic regression with CISA KEV catalog labels |
+| Agent 3 — Robot Integrity Monitoring | Identifies abnormal robotic behavior | Keras neural network |
+| Orchestrator | Consolidates agent findings and evaluates detection scores | Multi-agent coordination |
+| NLP Alert Explainer | Converts detection results into operator-readable security briefs | Natural language processing |
+
+### Repository Organization
+
+| File or Directory | Description |
+|---|---|
+| `FN_DynamicAttackSim_*.ipynb` | Dynamic attack simulation and evaluation notebook |
+| `FN_PhalanxSENTINEL_PhalanxAI_ITAI2376.ipynb` | Main project notebook |
+| `FN_WorkingExample_PhalanxAI_ITAI2376.ipynb` | Working pipeline example |
+| `FN_Contribution_*.pdf` | Individual project contribution documentation |
+| `requirements.txt` | Dependencies for the original simulation and evaluation components |
+| `phalanx_core/` | Integrated agent and deep learning implementation |
+
+### Phalanx Core Components
+
+| Directory | Purpose |
+|---|---|
+| `phalanx_core/agents/` | Agent implementations, detection models, orchestration, and alert explanation |
+| `phalanx_core/collectors/` | Data acquisition and synthetic data generation |
+| `phalanx_core/data/` | Data resources and cybersecurity threat intelligence |
+| `phalanx_core/docs/` | Technical documentation and implementation reports |
+| `phalanx_core/experiments/` | Experimental evaluation, demonstrations, and optimization |
+| `phalanx_core/models/` | Directory designated for model artifacts |
+| `phalanx_core/notebooks/` | Supporting deep learning notebooks |
+| `phalanx_core/pipeline/` | Data cleaning, feature engineering, and dataset preparation |
+| `phalanx_core/reports/` | Performance metrics, confusion matrices, and experimental results |
+| `phalanx_core/tests/` | Automated software tests |
+
+### Installation and Execution
+
+The simulation notebooks and core implementation maintain separate dependency requirements.
+
+For the original simulation components, refer to the installation instructions in this README and the root `requirements.txt` file.
+
+For the integrated deep learning implementation, refer to:
+
+- [Phalanx Core Documentation](phalanx_core/README.md)
+- [Core Dependencies](phalanx_core/requirements.txt)
+- [Deep Learning Notebook](phalanx_core/notebooks/PhalanxSENTINEL_DeepLearning.ipynb)
+- [Evaluation Reports](phalanx_core/reports/)
+- [Automated Tests](phalanx_core/tests/)
+
+The core implementation includes a Makefile supporting environment setup, model development, and testing. Refer to the core documentation for platform-specific execution requirements.
+
+### Collaborative Development and Repository Integration
+
+The deep learning implementation was incorporated into the existing PhalanxSENTINEL repository through a Git bundle and controlled branch merge.
+
+The integration process preserved the existing simulation notebooks, original project documentation, dependency files, and individual developer commit history.
+
+- Integrated branch: `add-deep-learning-models`
+- Integration commit: `8ed3809`
+- Repository integration: Nichelle Graf
+
+### Project Status and Limitations
+
+PhalanxSENTINEL is an educational cybersecurity research prototype and is not intended for production deployment.
+
+The repository contains simulation materials, trained-model development code, recorded evaluation results, supporting documentation, and automated testing resources.
+
+Repository integration has been completed successfully. End-to-end interoperability and independent functional validation of the combined components remain separate evaluation activities.
 
 **Detection technology:** To be documented as the team's implementation develops.
-
-### Agent 3 — Robot Integrity Monitoring
-Analyzes robotic telemetry, command sources, timing, and movement behavior to identify potentially unauthorized commands or abnormal robot operations.
-
-**Detection technology:** Random Forest machine learning classifier.
-
-Together, these functions form the foundation of the proposed cybersecurity monitoring system.
-
-The complete system architecture and agent integration strategy remain under development.
 
 ---
 
@@ -123,23 +183,60 @@ Additional technologies supporting the complete multi-agent architecture will be
 
 ## Repository Organization
 
-The repository will be organized as development continues.
+The repository combines the original threat simulation and evaluation
+components with the integrated deep learning and multi-agent architecture.
 
 ```text
-PhalanxSENTINEL-DeepLearning-Final/
+PhalanxSENTINEL_DeepLearning-Final-Project/
 │
 ├── README.md
 ├── requirements.txt
 │
-├── notebooks/
-│   └── PhalanxSENTINEL_Dynamic_Threat_Simulation.ipynb
+├── FN_Contribution_NichelleGraf_*.pdf
+├── FN_DynamicAttackSim_NichelleGraf_*.ipynb
+├── FN_PhalanxSENTINEL_PhalanxAI_ITAI2376.ipynb
+├── FN_WorkingExample_PhalanxAI_ITAI2376.ipynb
 │
-├── docs/
-│   ├── Project_Proposal.pdf
-│   └── Evaluation_Strategy.md
-│
-└── team_contributions/
+└── phalanx_core/
+    ├── README.md
+    ├── requirements.txt
+    ├── Makefile
+    ├── LICENSE
+    ├── config.yaml
+    │
+    ├── agents/
+    │   ├── agent1_anomaly/
+    │   ├── agent2_assessment/
+    │   ├── agent3_integrity/
+    │   ├── explainer/
+    │   └── orchestrator/
+    │
+    ├── collectors/
+    ├── data/
+    │   ├── processed/
+    │   ├── raw/
+    │   └── threat/
+    │
+    ├── docs/
+    ├── experiments/
+    ├── models/
+    ├── notebooks/
+    ├── pipeline/
+    ├── reports/
+    └── tests/
 ```
+
+The root-level notebooks provide simulation, evaluation, and working
+implementation examples. The `phalanx_core/` directory contains the
+integrated agent architecture, machine learning and deep learning
+implementations, data processing pipelines, technical documentation,
+evaluation results, and automated testing resources.
+
+Separate dependency files are maintained for the simulation environment
+and the core implementation.
+
+For additional implementation details, see the
+[Phalanx Core README](phalanx_core/README.md).
 
 Some files and directories may not be available during the initial repository setup.
 
@@ -216,11 +313,13 @@ Houston City College
 ITAI 2376 — Deep Learning  
 Fall 2026
 
-**Documented contribution:**
+**Documented Team Contributions:**
 
-**Nichelle Graf** — Dynamic Threat Simulation, Detection Evaluation, Interactive Testing, and Evaluation Methodology.
+- **Robert Thompson** — Core System Architecture, Multi-Agent System Development, Machine Learning and Deep Learning Model Implementation, Data Processing Pipelines, Threat Intelligence Integration, Agent Orchestration, NLP Alert Explanation, Model Performance Evaluation, and Technical Documentation.
 
-Additional team member responsibilities and contributions will be documented as the project develops.
+- **Njeh Ababi** — Contribution details pending final confirmation.
+
+- **Nichelle Graf** — Dynamic Threat Simulation, Detection Evaluation, Interactive Testing, Evaluation Methodology, Jupyter Notebook Adaptation, Git Repository Management, Core System Repository Integration, Version Control, and Project Documentation.
 
 ---
 
