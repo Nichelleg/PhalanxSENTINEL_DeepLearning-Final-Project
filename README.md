@@ -317,7 +317,7 @@ Fall 2026
 
 - **Robert Thompson** — Core System Architecture, Multi-Agent System Development, Machine Learning and Deep Learning Model Implementation, Data Processing Pipelines, Threat Intelligence Integration, Agent Orchestration, NLP Alert Explanation, Model Performance Evaluation, and Technical Documentation.
 
-- **Njeh Ababi** — Contribution details pending final confirmation.
+- **Njeh Ababi** — NLP alerts for explanations.
 
 - **Nichelle Graf** — Dynamic Threat Simulation, Detection Evaluation, Interactive Testing, Evaluation Methodology, Jupyter Notebook Adaptation, Git Repository Management, Core System Repository Integration, Version Control, and Project Documentation.
 
