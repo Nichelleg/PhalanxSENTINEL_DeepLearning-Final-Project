@@ -1,15 +1,10 @@
 # 🛡️ PhalanxSENTINEL
-### AI-Powered Cybersecurity for Robotic Warehouse Operations
+## AI-Powered Cybersecurity for Robotic Warehouse Operations
+### Course Final Project - AI Agent Creation
+#### **Developed by Phalanx AI:**  Robert Thompson, Emmanuel Ababio, Nichelle Graf
+#### ITAI 2376 - Deep Learning AI  |  Houston City College   |   Fall 2026   |   Professor Viswanatha Rao
 
-#### **Developed by Phalanx AI:** Robert Thompson, Njeh Ababio, Nichelle Graf
-
-#### Final Project  |  ITAI 2376 - Deep Learning  |  Fall 2026
-
-#### **Houston City College**
-
-**Project Status:** Development and Prototype Testing
-
----
+ ---
 
 ## Project Overview
 
@@ -317,7 +312,7 @@ Fall 2026
 
 - **Robert Thompson** — Core System Architecture, Multi-Agent System Development, Machine Learning and Deep Learning Model Implementation, Data Processing Pipelines, Threat Intelligence Integration, Agent Orchestration, NLP Alert Explanation, Model Performance Evaluation, and Technical Documentation.
 
-- **Njeh Ababi** — NLP alerts for explanations.
+- **Emmanuel Ababio** — NLP alert-explanation module, turning detections into plain-language operator briefs with severity and recommended controls.
 
 - **Nichelle Graf** — Dynamic Threat Simulation, Detection Evaluation, Interactive Testing, Evaluation Methodology, Jupyter Notebook Adaptation, Git Repository Management, Core System Repository Integration, Version Control, and Project Documentation.
 
