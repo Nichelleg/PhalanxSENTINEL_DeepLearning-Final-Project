@@ -6,6 +6,18 @@
 
  ---
 
+## 🎥 Final Project Demonstration Video
+
+The live demonstration showcases the PhalanxSENTINEL multi-agent cybersecurity system, including threat detection, vulnerability prioritization, agent orchestration, and NLP-generated operator alert explanations.
+
+**Presented by:** Emmanuel Ababio
+
+**[Download Final Project Demonstration Video (MP4 – 352 MB)](https://github.com/Nichelleg/PhalanxSENTINEL_DeepLearning-Final-Project/releases/download/v1.0/FN_DemoVideo_EmmanuelABABIO_PhalanxAI_ITAI2376.mp4)**
+
+The video is hosted under GitHub Releases (v1.0) to accommodate the file size and preserve recording quality.
+
+---
+
 ## Project Overview
 
 **PhalanxSENTINEL** is a proposed AI-powered cybersecurity monitoring system designed to help protect robotic warehouse environments against network threats, security vulnerabilities, and unauthorized robotic activity.
