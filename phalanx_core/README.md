@@ -1,6 +1,6 @@
 # PhalanxSENTINEL: Deep Learning Cybersecurity for Robotic Warehouse Automation
 
-Team Phalanx: **Robert Thompson** (Team Lead), **Olis Bahari**, **Njeh Ababio**, **Nichelle Graf**. Applied AI and Robotics AAS, Houston Community College, Fall 2026. Course: ITAI 2376 Deep Learning.
+Team Phalanx: **Robert Thompson** (Team Lead), **Emmanuel Ababio**, **Nichelle Graf**. Applied AI and Robotics AAS, Houston Community College, Fall 2026. Course: ITAI 2376 Deep Learning.
 
 Multi-agent AI system for detecting cyber threats against robots, PLCs, and industrial sensors in an automated warehouse environment. Three detection agents feed an orchestrator that tags findings with real MITRE ATT&CK for ICS technique IDs and defensive controls from NIST CSF 2.0, IEC 62443, NIST SP 800-82 Rev. 3, and MITRE D3FEND.
 
