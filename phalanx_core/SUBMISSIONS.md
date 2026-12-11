@@ -1,4 +1,6 @@
-# Capstone Submissions - Team Phalanx
+# Capstone Submissions - Team Phalanx (Historical Supporting Materials)
+
+These phase records retain the earlier project membership and development history. For the final ITAI 2376 submission and current three-person course team, see the [main project README](../README.md).
 
 Robert Thompson, Olis Bahari, Njeh Ababio, and Nichelle Graf.
 

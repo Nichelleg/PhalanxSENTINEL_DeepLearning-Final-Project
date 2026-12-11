@@ -8,7 +8,7 @@ Multi-agent AI system for detecting cyber threats against robots, PLCs, and indu
 
 ## For graders and reviewers
 
-Start here. Each row below links to the full submission for one phase.
+The [main project README](../README.md) links to the final ITAI 2376 report, demonstration video and reflections. The phase documents below are supporting materials from the earlier development history.
 
 | Phase | Weeks | Primary Deliverable | Supporting Documents |
 |---|---|---|---|
@@ -20,8 +20,8 @@ Start here. Each row below links to the full submission for one phase.
 ### Run the deep-learning build 
 
 ```bash
-git clone https://github.com/W212444150/PhalanxSENTINEL_DeepLearning-Final-Project.git
-cd PhalanxSENTINEL_DeepLearning-Final-Project
+git clone https://github.com/Nichelleg/PhalanxSENTINEL_DeepLearning-Final-Project.git
+cd PhalanxSENTINEL_DeepLearning-Final-Project/phalanx_core
 make setup   # install dependencies (includes TensorFlow)
 make dl      # data + train both neural nets + KEV ranker + orchestrator
 make test    # pytest suite
@@ -29,7 +29,7 @@ make test    # pytest suite
 
 The seed in `config.yaml` is `null`, so every run draws fresh randomness. Data, splits, and network weights change each cycle, and the reported numbers move with them. Nothing is cached or pinned to a lucky run. Rerun `make dl` twice and the metrics differ, which is the honest signal that the pipeline actually trains instead of printing stored numbers.
 
-Google Colab (recommended for graders): open [`notebooks/Capstone_TeamPhalanx.ipynb`](notebooks/Capstone_TeamPhalanx.ipynb), set your GitHub handle in the clone cell, and run all. The live CISA KEV catalog returns 1,700+ real entries on Colab.
+Google Colab (recommended for graders): open [`notebooks/PhalanxSENTINEL_DeepLearning_ITAI2376.ipynb`](notebooks/PhalanxSENTINEL_DeepLearning_ITAI2376.ipynb) in a fresh Colab runtime and run the setup and pipeline cells in order. The live CISA KEV catalog returns 1,700+ real entries on Colab.
 
 ## Honest scope statement
 
