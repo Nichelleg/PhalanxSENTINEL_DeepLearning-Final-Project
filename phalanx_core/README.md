@@ -1,8 +1,10 @@
-# PhalanxSENTINEL: Deep Learning Cybersecurity for Robotic Warehouse Automation
-
-Team Phalanx: **Robert Thompson** (Team Lead), **Emmanuel Ababio**, **Nichelle Graf**. Applied AI and Robotics AAS, Houston Community College, Fall 2026. Course: ITAI 2376 Deep Learning.
+# **PhalanxSENTINEL:** Cybersecurity for Robotic Warehouse Automation
+### **Team Phalanx:** Robert Thompson (Team Lead), Emmanuel Ababio, Nichelle Graf
+#### ITAI 2376 Deep Learning | Applied AI and Robotics  |  Houston City College  |  Fall 2026
 
 Multi-agent AI system for detecting cyber threats against robots, PLCs, and industrial sensors in an automated warehouse environment. Three detection agents feed an orchestrator that tags findings with real MITRE ATT&CK for ICS technique IDs and defensive controls from NIST CSF 2.0, IEC 62443, NIST SP 800-82 Rev. 3, and MITRE D3FEND.
+
+---
 
 ## For graders and reviewers
 
@@ -13,9 +15,9 @@ Start here. Each row below links to the full submission for one phase.
 | Phase 01 | 1-3 | [Initial Advance (slide deck)](docs/phase01-initial-advance.pptx) | [Phase 01 markdown](docs/phase01-initial-advance.md) |
 | Phase 02 | 4-6 | [Phase 02 Data Report](docs/phase02-data-report.md) | - |
 | Phase 03 | 7-10 | **[Phase 03 Deliverable (Word)](docs/Phalanx_Phase03_Deliverable.docx)** or [PDF](docs/Phalanx_Phase03_Deliverable.pdf) | [Model Report](docs/phase03-model-report.md), [Limitation Fixes](docs/phase03-limitation-fixes.md) |
-| Phase 04 | 11-12 | Integration, red team dry run, final delivery (planned) | - |
+| Phase 04 | 11-12 | Integration, red team dry run, final delivery | - |
 
-### Run the deep-learning build (ITAI 2376)
+### Run the deep-learning build 
 
 ```bash
 git clone https://github.com/W212444150/PhalanxSENTINEL_DeepLearning-Final-Project.git
@@ -185,8 +187,8 @@ Full Phase 02 data report: [`docs/phase02-data-report.md`](docs/phase02-data-rep
 ## Team and contributions
 
 - Robert Thompson (Team Lead): system architecture, synthetic data generators, feature-engineering pipelines, the Agent 1 and Agent 3 neural-net detectors, and the orchestrator.
-- Nichelle Graf: the Dynamic Attack Simulation and Evaluation Module (attack simulator), evaluation methodology, and the repository.
-- Njeh Ababio: the NLP alert-explanation module (`agents/explainer/`), turning detections into plain-language operator briefs.
-- Olis Bahari: testing, evaluation runs, and documentation, shared with Robert Thompson and the wider team.
+- Nichelle Graf: Dynamic Attack Simulation and Evaluation Module (attack simulator), evaluation methodology, and repository development.
+- Emmanuel Ababio: the NLP alert-explanation module (`agents/explainer/`), turning detections into plain-language operator briefs.
+
 
 License: Academic use. See `LICENSE` for details.
